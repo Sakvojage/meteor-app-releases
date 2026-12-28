@@ -6,3 +6,8 @@ Download the APK from the [latest release](https://github.com/Sakvojage/meteor-a
 From version 0.19.0 on, the app tells you when there is a newer version and installs it after you confirm.
 
 If you have a version older than 0.19.0, uninstall it first.
+
+## User manual
+
+- [English](Meteor-1-user-manual.pdf)
+- [Lietuviškai](Meteor-1-naudotojo-vadovas.pdf)
